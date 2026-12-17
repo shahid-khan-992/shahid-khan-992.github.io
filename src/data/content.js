@@ -10,7 +10,7 @@ export const profile = {
   email: "shahidayyubkn@gmail.com",
   phone: "+91 72769 28005",
   whatsapp: "917276928005",
-  linkedin: "https://www.linkedin.com/in/shahid-khan-843baa317",
+  linkedin: "https://www.linkedin.com/in/shahid-khan-2a4203446",
   github: "https://github.com/shahid-khan-992",
   resume: "Shahid-Ayyub-UI-Developer-Resume.pdf",
   photo: "profile.jpg",
