@@ -42,4 +42,4 @@ Every push to `main` builds the site and deploys it to GitHub Pages automaticall
 
 ## 👤 Contact
 
-**Shahid Ayyub** · [LinkedIn](https://www.linkedin.com/in/shahid-khan-2a4203446) · [GitHub](https://github.com/shahid-khan-992) · shahidayyubkn@gmail.com
+**Shahid Ayyub** · [LinkedIn](https://www.linkedin.com/in/shahid-khan-843baa317) · [GitHub](https://github.com/shahid-khan-992) · shahidayyubkn@gmail.com
