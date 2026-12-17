@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>LinkedIn banner – Shahid Ayyub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+  /* LinkedIn cover: 1584 x 396. The profile photo covers the lower-left, so content sits on the right. */
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1584px; height: 396px; overflow: hidden; }
+  body {
+    position: relative;
+    background: #0b0b12;
+    font-family: "Inter", sans-serif;
+    color: #ececf3;
+  }
+  .grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 45%, #000 100%);
+  }
+  .blob { position: absolute; border-radius: 50%; filter: blur(90px); }
+  .b1 { width: 560px; height: 560px; background: rgba(124,92,255,.55); right: -120px; top: -260px; }
+  .b2 { width: 420px; height: 420px; background: rgba(34,211,238,.30); right: 420px; bottom: -300px; }
+  .b3 { width: 360px; height: 360px; background: rgba(124,92,255,.22); left: -160px; top: -200px; }
+
+  .content {
+    position: absolute;
+    right: 96px; top: 50%;
+    transform: translateY(-50%);
+    width: 1000px;
+    text-align: right;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-family: "Sora", sans-serif; font-weight: 600;
+    font-size: 17px; letter-spacing: .2em; text-transform: uppercase;
+    color: #a593ff;
+  }
+  .eyebrow::before { content: ""; width: 36px; height: 2px; border-radius: 2px; background: linear-gradient(90deg,#7c5cff,#22d3ee); }
+  h1 {
+    margin-top: 14px;
+    font-family: "Sora", sans-serif; font-weight: 800;
+    font-size: 52px; line-height: 1.12; letter-spacing: -.03em; white-space: nowrap;
+  }
+  .grad {
+    background: linear-gradient(120deg, #7c5cff 0%, #5b8cff 50%, #22d3ee 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .chips { margin-top: 24px; display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+  .chip {
+    padding: 8px 16px; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.12);
+    background: rgba(255,255,255,.05);
+    font-size: 17px; font-weight: 500; color: #d6d6e4;
+  }
+  .url {
+    margin-top: 22px;
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: "Sora", sans-serif; font-weight: 600; font-size: 19px; color: #ececf3;
+  }
+  .url .dot { width: 10px; height: 10px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 6px rgba(34,197,94,.15); }
+  .url span.muted { color: #a1a1b5; font-weight: 500; }
+
+  /* decorative design-tool frame on the left-centre, clear of the profile photo */
+  .frame {
+    position: absolute; left: 380px; top: 58px;
+    width: 130px; height: 96px; border-radius: 14px;
+    border: 1.5px dashed rgba(165,147,255,.55);
+  }
+  .frame::before, .frame::after {
+    content: ""; position: absolute; width: 9px; height: 9px; background: #fff; border: 1.5px solid #7c5cff; border-radius: 2px;
+  }
+  .frame::before { left: -6px; top: -6px; }
+  .frame::after { right: -6px; bottom: -6px; }
+  .frame-label {
+    position: absolute; left: 380px; top: 30px;
+    font-size: 13px; font-weight: 600; color: #fff;
+    background: #7c5cff; padding: 3px 9px; border-radius: 6px;
+  }
+  .code {
+    position: absolute; left: 380px; top: 186px;
+    font-family: Consolas, "Courier New", monospace; font-size: 15px; line-height: 1.6; color: #6f6f88;
+  }
+  .code .k { color: #a593ff; } .code .s { color: #22d3ee; } .code .t { color: #f472b6; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+
+  <div class="frame-label">Figma</div>
+  <div class="frame"></div>
+  <pre class="code"><span class="t">&lt;Hero</span> <span class="k">theme</span>=<span class="s">"dark"</span> <span class="t">/&gt;</span>
+<span class="k">.card</span> { <span class="k">border-radius</span>: <span class="s">16px</span>; }</pre>
+
+  <div class="content">
+    <div class="eyebrow">UI Developer · Front-End Web Designer</div>
+    <h1>Figma designs → <span class="grad">pixel-perfect</span><br />web interfaces</h1>
+    <div class="chips">
+      <span class="chip">React.js</span>
+      <span class="chip">HTML / CSS / SCSS</span>
+      <span class="chip">Tailwind CSS</span>
+      <span class="chip">Figma UI/UX</span>
+      <span class="chip">Dark / Light Themes</span>
+    </div>
+    <div class="url"><span class="dot"></span> shahid-khan-992.github.io <span class="muted">· 2.5+ yrs · Nashik</span></div>
+  </div>
+</body>
+</html>
