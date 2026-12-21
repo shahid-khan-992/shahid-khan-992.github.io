@@ -43,7 +43,7 @@ export default function Projects() {
 
         <div className="projects-grid">
           {list.map((p, i) => (
-            <Reveal key={`${filter}-${p.repo}`} delay={(i % 3) * 80} as="article" className="card project">
+            <Reveal key={`${filter}-${p.title}`} delay={(i % 3) * 80} as="article" className="card project">
               <div className="project-media">
                 <img src={p.image} alt={`${p.title} screenshot`} loading="lazy" width="900" height="546" />
                 {p.featured && <span className="featured-tag">Featured</span>}

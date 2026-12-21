@@ -7,8 +7,8 @@ import Reveal from "./Reveal";
 const items = [
   { cls: "ic-mail", icon: FiMail, label: "Email", value: profile.email, href: `mailto:${profile.email}` },
   { cls: "ic-wa", icon: FaWhatsapp, label: "WhatsApp", value: profile.phone, href: whatsappLink(), external: true },
-  { cls: "ic-in", icon: FaLinkedinIn, label: "LinkedIn", value: "Shahid Ayyub", href: profile.linkedin, external: true },
-  { cls: "ic-gh", icon: FaGithub, label: "GitHub", value: "shahid-khan-992", href: profile.github, external: true },
+  { cls: "ic-in", icon: FaLinkedinIn, label: "LinkedIn", value: profile.name, href: profile.linkedin, external: true },
+  { cls: "ic-gh", icon: FaGithub, label: "GitHub", value: profile.github.replace(/^https?:\/\/(www\.)?github\.com\//, "").replace(/\/$/, ""), href: profile.github, external: true },
   { cls: "ic-loc", icon: FiMapPin, label: "Location", value: profile.location },
 ];
 

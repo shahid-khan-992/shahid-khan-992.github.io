@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "title": "Cricket Auction App",
+      "count": "40+",
+      "unit": "screens",
+      "text": "End-to-end Figma design for an auction / Dream11-style app: requirement study, wireframes, desktop admin wireframes and a full liquid-theme UI.",
+      "tags": [
+        "UI Design",
+        "Wireframing",
+        "Liquid theme"
+      ]
+    },
+    {
+      "title": "Padel Park CMS Admin",
+      "count": "200+",
+      "unit": "screens",
+      "text": "Component-based admin screens covering inventory, warehouse, e-commerce, ERP/Tally, billing, import/export and vendor onboarding.",
+      "tags": [
+        "Admin CMS",
+        "Design system",
+        "Workflows"
+      ]
+    },
+    {
+      "title": "Reeborn Auction App",
+      "count": "11",
+      "unit": "screens",
+      "text": "Application screens designed as part of the overall auction product experience.",
+      "tags": [
+        "Mobile UI",
+        "Figma"
+      ]
+    },
+    {
+      "title": "Z-Flow HRMS Mobile",
+      "count": "10–12",
+      "unit": "wireframes",
+      "text": "Component-based mobile wireframes for the assigned HRMS flow.",
+      "tags": [
+        "Mobile",
+        "Wireframing"
+      ]
+    }
+  ]
+}

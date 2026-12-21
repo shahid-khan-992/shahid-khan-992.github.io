@@ -1,0 +1,21 @@
+{
+  "firstName": "Shahid",
+  "lastName": "Ayyub",
+  "status": "Open to new opportunities",
+  "roles": [
+    "UI Developer",
+    "Front-End Web Designer",
+    "Figma → React Specialist",
+    "UI/UX Designer"
+  ],
+  "tagline": "I turn Figma designs into responsive, pixel-perfect web interfaces with clean CSS architecture, multi-theme UI and React.js.",
+  "experience": "2.5+",
+  "location": "Nashik, Maharashtra, India",
+  "email": "shahidayyubkn@gmail.com",
+  "phone": "+91 72769 28005",
+  "whatsapp": "917276928005",
+  "linkedin": "https://www.linkedin.com/in/shahid-khan-843baa317",
+  "github": "https://github.com/shahid-khan-992",
+  "photo": "/profile.jpg",
+  "resume": "/Shahid-Ayyub-UI-Developer-Resume.pdf"
+}

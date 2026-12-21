@@ -1,0 +1,34 @@
+{
+  "services": [
+    {
+      "icon": "code",
+      "title": "Figma → Pixel-Perfect UI",
+      "text": "Responsive HTML/CSS and React interfaces built faithfully from Figma and approved designs, across mobile, tablet and desktop."
+    },
+    {
+      "icon": "react",
+      "title": "React.js Front-End",
+      "text": "Component-based React UI with reusable components, state, conditional rendering, React Router and API integration."
+    },
+    {
+      "icon": "layers",
+      "title": "CSS Architecture & Themes",
+      "text": "Structured, component-wise CSS/SCSS with CSS variables, dark/light and multi-colour themes, and compact/normal modes."
+    },
+    {
+      "icon": "figma",
+      "title": "UI/UX Design & Wireframing",
+      "text": "End-to-end Figma design: requirement study, wireframes and component-based screens for web, admin CMS and mobile apps."
+    },
+    {
+      "icon": "file",
+      "title": "PDF & Emailer Development",
+      "text": "HTML/CSS invoice and report PDFs using HTML tables and Ant Design, plus table-based HTML emailers that render everywhere."
+    },
+    {
+      "icon": "spark",
+      "title": "HTML5 Banners & Creatives",
+      "text": "HTML5 ads, GIF and interactive animations in Google Web Designer, and social media creatives in Canva."
+    }
+  ]
+}

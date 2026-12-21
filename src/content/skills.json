@@ -1,0 +1,92 @@
+{
+  "groups": [
+    {
+      "title": "Front-End",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "SCSS",
+        "JavaScript",
+        "React.js",
+        "Tailwind CSS",
+        "Bootstrap",
+        "Ant Design",
+        "React Native (Basic)"
+      ]
+    },
+    {
+      "title": "React & App Dev",
+      "items": [
+        "Components",
+        "Reusable UI",
+        "State management",
+        "Conditional rendering",
+        "React Router",
+        "API integration",
+        "Context API"
+      ]
+    },
+    {
+      "title": "UI Development",
+      "items": [
+        "Responsive design",
+        "Pixel-perfect UI",
+        "Figma → HTML",
+        "Figma → React",
+        "CSS architecture",
+        "Multi-theme UI",
+        "Live UI fixes"
+      ]
+    },
+    {
+      "title": "Design",
+      "items": [
+        "Figma",
+        "Wireframing",
+        "Component-based design",
+        "Photoshop",
+        "Illustrator",
+        "Canva"
+      ]
+    },
+    {
+      "title": "Tools & Libraries",
+      "items": [
+        "Git",
+        "GitHub",
+        "Swiper.js",
+        "AOS",
+        "Google Web Designer",
+        "XAMPP",
+        "FileZilla",
+        "Vite"
+      ]
+    },
+    {
+      "title": "AI",
+      "items": [
+        "Claude Code",
+        "AI-assisted development",
+        "Debugging",
+        "Code refactoring"
+      ]
+    }
+  ],
+  "marquee": [
+    "HTML5",
+    "CSS3",
+    "SCSS",
+    "JavaScript",
+    "React.js",
+    "Tailwind CSS",
+    "Bootstrap",
+    "Ant Design",
+    "Figma",
+    "Photoshop",
+    "Illustrator",
+    "Git",
+    "Swiper.js",
+    "Google Web Designer",
+    "Claude Code"
+  ]
+}

@@ -18,10 +18,10 @@ export default function Footer() {
         <div className="container footer-inner">
           <a href="#home" className="logo">
             <span className="logo-mark">SA</span>
-            <span>Shahid Ayyub</span>
+            <span>{profile.name}</span>
           </a>
           <p>
-            © {new Date().getFullYear()} Shahid Ayyub · Designed &amp; built with React, AI-assisted with Claude Code.
+            © {new Date().getFullYear()} {profile.name} · Designed &amp; built with React, AI-assisted with Claude Code.
           </p>
           <div className="footer-social">
             <a className="icon-btn" href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">

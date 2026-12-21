@@ -1,0 +1,164 @@
+{
+  "projects": [
+    {
+      "title": "Connectly – Social Network",
+      "text": "Social networking app with feed, profiles, friends, group chats, notifications and dark mode.",
+      "tags": [
+        "React",
+        "React Router",
+        "Vite"
+      ],
+      "category": "React",
+      "featured": true,
+      "image": "/projects/connectly-social-network.jpg",
+      "live": "https://shahid-khan-992.github.io/connectly-social-network/",
+      "code": "https://github.com/shahid-khan-992/connectly-social-network"
+    },
+    {
+      "title": "E-commerce Store",
+      "text": "Clothing store with category filters, search, cart with totals, wishlist and order confirmation.",
+      "tags": [
+        "React",
+        "Tailwind CSS"
+      ],
+      "category": "React",
+      "featured": true,
+      "image": "/projects/Ecommerce-website-React.jpg",
+      "live": "https://shahid-khan-992.github.io/Ecommerce-website-React/",
+      "code": "https://github.com/shahid-khan-992/Ecommerce-website-React"
+    },
+    {
+      "title": "Grocify – Grocery Store",
+      "text": "Grocery website with categories, product listings, discounts, Swiper testimonials and routed category pages.",
+      "tags": [
+        "React",
+        "Tailwind CSS",
+        "Swiper"
+      ],
+      "category": "React",
+      "featured": true,
+      "image": "/projects/Grocify-Website.jpg",
+      "live": "https://shahid-khan-992.github.io/Grocify-Website/",
+      "code": "https://github.com/shahid-khan-992/Grocify-Website"
+    },
+    {
+      "title": "Taxi Driver Dashboard",
+      "text": "Dark-theme dashboard with stat cards, Recharts earnings chart, transfers list and collapsible sidebar.",
+      "tags": [
+        "React",
+        "Recharts"
+      ],
+      "category": "React",
+      "featured": true,
+      "image": "/projects/Dashboard-React.jpg",
+      "live": "https://shahid-khan-992.github.io/Dashboard-React/",
+      "code": "https://github.com/shahid-khan-992/Dashboard-React"
+    },
+    {
+      "title": "Login & Signup Flow",
+      "text": "Sign up, log in, forgot/reset password and protected routes using MockAPI and localStorage.",
+      "tags": [
+        "React",
+        "React Router",
+        "MockAPI"
+      ],
+      "category": "React",
+      "featured": false,
+      "image": "/projects/Login-Signup-React.jpg",
+      "live": "https://shahid-khan-992.github.io/Login-Signup-React/",
+      "code": "https://github.com/shahid-khan-992/Login-Signup-React"
+    },
+    {
+      "title": "CRUD Operations",
+      "text": "Form submit (POST), table listing (GET) and delete (DELETE) through MockAPI, with toasts.",
+      "tags": [
+        "React",
+        "REST API"
+      ],
+      "category": "React",
+      "featured": false,
+      "image": "/projects/Todo-Operation-React.jpg",
+      "live": "https://shahid-khan-992.github.io/Todo-Operation-React/",
+      "code": "https://github.com/shahid-khan-992/Todo-Operation-React"
+    },
+    {
+      "title": "React Portfolio",
+      "text": "Portfolio with services, projects, education, pricing plans and a testimonial slider.",
+      "tags": [
+        "React",
+        "React Slick"
+      ],
+      "category": "React",
+      "featured": false,
+      "image": "/projects/React-Portfolio-Website.jpg",
+      "live": "https://shahid-khan-992.github.io/React-Portfolio-Website/",
+      "code": "https://github.com/shahid-khan-992/React-Portfolio-Website"
+    },
+    {
+      "title": "Add to Cart",
+      "text": "Product grid with duplicate-safe add to cart, live cart count and a slide-in cart sidebar.",
+      "tags": [
+        "React",
+        "CSS"
+      ],
+      "category": "React",
+      "featured": false,
+      "image": "/projects/Add-Cart-React.jpg",
+      "live": "https://shahid-khan-992.github.io/Add-Cart-React/",
+      "code": "https://github.com/shahid-khan-992/Add-Cart-React"
+    },
+    {
+      "title": "Context API Product List",
+      "text": "Global state with the React Context API: shared data and delete without prop drilling.",
+      "tags": [
+        "React",
+        "Context API"
+      ],
+      "category": "React",
+      "featured": false,
+      "image": "/projects/Context-Api-React.jpg",
+      "live": "https://shahid-khan-992.github.io/Context-Api-React/",
+      "code": "https://github.com/shahid-khan-992/Context-Api-React"
+    },
+    {
+      "title": "Food Delivery Website",
+      "text": "Menu loaded from JSON, add-to-cart sidebar with totals, Swiper testimonials and mobile menu.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "category": "HTML/CSS",
+      "featured": false,
+      "image": "/projects/Backery-Website.jpg",
+      "live": "https://shahid-khan-992.github.io/Backery-Website/",
+      "code": "https://github.com/shahid-khan-992/Backery-Website"
+    },
+    {
+      "title": "Tailwind Portfolio",
+      "text": "Responsive portfolio with about, services, works gallery, blog and contact sections.",
+      "tags": [
+        "HTML",
+        "Tailwind CSS"
+      ],
+      "category": "Tailwind",
+      "featured": false,
+      "image": "/projects/Tailwind-Portfolio.jpg",
+      "live": "https://shahid-khan-992.github.io/Tailwind-Portfolio/",
+      "code": "https://github.com/shahid-khan-992/Tailwind-Portfolio"
+    },
+    {
+      "title": "Portfolio Landing Page",
+      "text": "Single-page personal portfolio built with HTML and Tailwind CSS.",
+      "tags": [
+        "HTML",
+        "Tailwind CSS"
+      ],
+      "category": "Tailwind",
+      "featured": false,
+      "image": "/projects/Tailwind-Portfolio-Mini.jpg",
+      "live": "https://shahid-khan-992.github.io/Tailwind-Portfolio-Mini/",
+      "code": "https://github.com/shahid-khan-992/Tailwind-Portfolio-Mini"
+    }
+  ]
+}

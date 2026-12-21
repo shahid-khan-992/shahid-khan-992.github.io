@@ -47,12 +47,12 @@ export default function Hero() {
         <div className="hero-grid">
           <div>
             <Reveal className="status-pill">
-              <span className="status-dot" /> Open to new opportunities
+              <span className="status-dot" /> {profile.status}
             </Reveal>
             <Reveal delay={80}>
               <p className="hero-hello">Hi, I'm 👋</p>
               <h1>
-                {profile.firstName} <span className="grad-text">Ayyub</span>
+                {profile.firstName} <span className="grad-text">{profile.lastName}</span>
               </h1>
             </Reveal>
             <Reveal delay={160}>
@@ -63,7 +63,7 @@ export default function Hero() {
                 </span>
               </p>
               <p className="hero-text">
-                {profile.tagline} Based in Nashik with <strong>{profile.experience} years</strong> of experience.
+                {profile.tagline} Based in {profile.location.split(",")[0]} with <strong>{profile.experience} years</strong> of experience.
               </p>
             </Reveal>
             <Reveal delay={240} className="hero-cta">
@@ -94,7 +94,7 @@ export default function Hero() {
 
           <Reveal delay={200} className="hero-visual">
             <div className="photo-frame">
-              <img src={profile.photo} alt="Shahid Ayyub" width="760" height="760" fetchPriority="high" />
+              <img src={profile.photo} alt={profile.name} width="760" height="760" fetchPriority="high" />
             </div>
             <div className="float-card fc-1">
               <span className="ic" style={{ background: "linear-gradient(135deg,#f24e1e,#a259ff)" }}>

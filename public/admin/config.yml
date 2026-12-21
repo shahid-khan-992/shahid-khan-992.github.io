@@ -1,0 +1,208 @@
+# Admin panel (Sveltia CMS) configuration.
+# Every Save commits to GitHub; GitHub Actions checks the content and deploys.
+# If the check fails, nothing is deployed and the live site stays as it was.
+
+backend:
+  name: github
+  repo: shahid-khan-992/shahid-khan-992.github.io
+  branch: main
+  commit_messages:
+    create: "Content: create {{collection}} “{{slug}}”"
+    update: "Content: update {{collection}} “{{slug}}”"
+    delete: "Content: delete {{collection}} “{{slug}}”"
+    uploadMedia: "Content: upload “{{path}}”"
+    deleteMedia: "Content: delete “{{path}}”"
+
+site_url: https://shahid-khan-992.github.io/
+display_url: https://shahid-khan-992.github.io/
+
+# Uploaded images/files go to public/uploads and are served from /uploads
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: website
+    label: Website Content
+    files:
+      # ---------------------------------------------------------------- 1
+      - name: profile
+        label: "1. Profile, Photo, Resume & Contact"
+        file: src/content/profile.json
+        fields:
+          - { name: firstName, label: "First name", widget: string }
+          - { name: lastName, label: "Last name (gradient colour)", widget: string, required: false }
+          - { name: status, label: "Status badge (top of page)", widget: string, hint: "e.g. Open to new opportunities" }
+          - name: roles
+            label: "Roles (typing animation)"
+            widget: list
+            field: { name: role, label: Role, widget: string }
+          - { name: tagline, label: "Tagline (hero text)", widget: text }
+          - { name: experience, label: "Years of experience", widget: string, hint: "e.g. 2.5+ or 3+" }
+          - { name: location, label: "Location", widget: string, hint: "City first, e.g. Nashik, Maharashtra, India" }
+          - { name: email, label: "Email", widget: string }
+          - { name: phone, label: "Phone (as shown on site)", widget: string, hint: "e.g. +91 72769 28005" }
+          - { name: whatsapp, label: "WhatsApp number (with country code, digits only)", widget: string, hint: "e.g. 917276928005" }
+          - { name: linkedin, label: "LinkedIn URL", widget: string }
+          - { name: github, label: "GitHub URL", widget: string }
+          - { name: photo, label: "Profile photo", widget: image, hint: "Square photo works best" }
+          - { name: resume, label: "Resume PDF", widget: file, hint: "Upload a new PDF to replace the downloadable resume" }
+
+      # ---------------------------------------------------------------- 2
+      - name: stats
+        label: "2. Stats (numbers under the hero)"
+        file: src/content/stats.json
+        fields:
+          - name: stats
+            label: Stats
+            widget: list
+            fields:
+              - { name: value, label: "Number", widget: string, hint: "e.g. 260+" }
+              - { name: label, label: "Label", widget: string }
+
+      # ---------------------------------------------------------------- 3
+      - name: about
+        label: "3. About, Education & Certification"
+        file: src/content/about.json
+        fields:
+          - name: paragraphs
+            label: "About paragraphs (first one is shown bigger)"
+            widget: list
+            field: { name: paragraph, label: Paragraph, widget: text }
+          - name: facts
+            label: "Quick facts (small cards)"
+            widget: list
+            fields:
+              - { name: label, label: Label, widget: string }
+              - { name: value, label: Value, widget: string }
+          - name: education
+            label: Education
+            widget: object
+            fields:
+              - { name: title, label: Degree, widget: string }
+              - { name: place, label: "College / University", widget: string }
+              - { name: period, label: Years, widget: string }
+          - name: certification
+            label: Certification
+            widget: object
+            fields:
+              - { name: title, label: Course, widget: string }
+              - { name: place, label: Institute, widget: string }
+              - { name: period, label: Dates, widget: string }
+
+      # ---------------------------------------------------------------- 4
+      - name: services
+        label: "4. Services (What I do)"
+        file: src/content/services.json
+        fields:
+          - name: services
+            label: Services
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - name: icon
+                label: Icon
+                widget: select
+                options:
+                  - { label: "Code </>", value: code }
+                  - { label: "React", value: react }
+                  - { label: "Layers (CSS)", value: layers }
+                  - { label: "Figma", value: figma }
+                  - { label: "Document (PDF)", value: file }
+                  - { label: "Sparkles", value: spark }
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Description, widget: text }
+
+      # ---------------------------------------------------------------- 5
+      - name: skills
+        label: "5. Skills"
+        file: src/content/skills.json
+        fields:
+          - name: groups
+            label: "Skill groups"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Group name", widget: string }
+              - name: items
+                label: Skills
+                widget: list
+                field: { name: skill, label: Skill, widget: string }
+          - name: marquee
+            label: "Scrolling skills strip (under hero)"
+            widget: list
+            field: { name: item, label: Skill, widget: string }
+
+      # ---------------------------------------------------------------- 6
+      - name: experience
+        label: "6. Experience (companies & their projects)"
+        file: src/content/experience.json
+        fields:
+          - name: jobs
+            label: Jobs
+            widget: list
+            summary: "{{fields.company}} – {{fields.role}}"
+            fields:
+              - { name: company, label: Company, widget: string }
+              - { name: role, label: Role, widget: string }
+              - { name: period, label: "Dates", widget: string, hint: "e.g. 26 May 2025 – Present" }
+              - { name: location, label: Location, widget: string }
+              - { name: current, label: "Current job?", widget: boolean, default: false }
+              - { name: summary, label: Summary, widget: text }
+              - name: projects
+                label: "Projects at this company"
+                widget: list
+                summary: "{{fields.name}}"
+                fields:
+                  - { name: name, label: "Project name", widget: string }
+                  - name: stack
+                    label: "Tech used"
+                    widget: list
+                    field: { name: tech, label: Tech, widget: string }
+                  - name: points
+                    label: "What you did (bullet points)"
+                    widget: list
+                    field: { name: point, label: Point, widget: text }
+
+      # ---------------------------------------------------------------- 7
+      - name: design
+        label: "7. Figma Design Work"
+        file: src/content/design.json
+        fields:
+          - name: items
+            label: "Design projects"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: count, label: "Number", widget: string, hint: "e.g. 40+" }
+              - { name: unit, label: "Unit", widget: string, hint: "e.g. screens" }
+              - { name: text, label: Description, widget: text }
+              - name: tags
+                label: Tags
+                widget: list
+                field: { name: tag, label: Tag, widget: string }
+
+      # ---------------------------------------------------------------- 8
+      - name: projects
+        label: "8. Projects"
+        file: src/content/projects.json
+        fields:
+          - name: projects
+            label: Projects
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Description, widget: text }
+              - name: tags
+                label: Tags
+                widget: list
+                field: { name: tag, label: Tag, widget: string }
+              - name: category
+                label: "Filter category"
+                widget: select
+                options: ["React", "Tailwind", "HTML/CSS"]
+              - { name: featured, label: "Show 'Featured' badge", widget: boolean, default: false }
+              - { name: image, label: "Screenshot", widget: image, hint: "Landscape screenshot, about 900 px wide" }
+              - { name: live, label: "Live demo URL", widget: string }
+              - { name: code, label: "GitHub code URL", widget: string, required: false }

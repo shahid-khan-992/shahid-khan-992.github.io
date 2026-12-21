@@ -1,0 +1,35 @@
+{
+  "paragraphs": [
+    "I'm a UI Developer and Front-End Web Designer from Nashik with 2.5 years of experience turning Figma designs into responsive, pixel-perfect web interfaces using HTML5, CSS3, SCSS, Tailwind CSS, Bootstrap, Ant Design and React.js.",
+    "I care about structure as much as looks: component-wise CSS architecture, CSS variables, dark/light and multi-colour themes, and UI that stays consistent on live products. Beyond code, I design in Figma (wireframes to full UI), build HTML/CSS PDF layouts and emailers, and create HTML5 banners in Google Web Designer.",
+    "I use AI-assisted development (Claude Code) to ship faster: quicker UI implementation, debugging, cross-theme testing and CSS refactoring."
+  ],
+  "facts": [
+    {
+      "label": "Based in",
+      "value": "Nashik, Maharashtra"
+    },
+    {
+      "label": "Currently",
+      "value": "UI Developer @ Maxdigi Solutions"
+    },
+    {
+      "label": "Experience",
+      "value": "2.5+ years"
+    },
+    {
+      "label": "Status",
+      "value": "Open to opportunities"
+    }
+  ],
+  "education": {
+    "title": "Bachelor of Commerce (B.Com)",
+    "place": "Brahma Valley College, Nashik – Savitribai Phule Pune University",
+    "period": "2021 – 2022"
+  },
+  "certification": {
+    "title": "Front-End Web Development Course in React.js",
+    "place": "Code Empower Academy",
+    "period": "May 2023 – Jun 2024"
+  }
+}

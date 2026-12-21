@@ -1,0 +1,147 @@
+{
+  "jobs": [
+    {
+      "role": "UI Developer / Front-End Web Designer",
+      "company": "Maxdigi Solutions Pvt. Ltd.",
+      "period": "26 May 2025 – Present",
+      "location": "Nashik, Maharashtra",
+      "current": true,
+      "summary": "Building and redesigning large-scale web apps, CMS dashboards and websites from Figma, plus Figma UI design, PDF layouts, emailers and HTML5 banners.",
+      "projects": [
+        {
+          "name": "Z-Flow Web Application",
+          "stack": [
+            "React.js",
+            "CSS",
+            "CSS variables"
+          ],
+          "points": [
+            "Rebuilt the large-scale app with a structured, component-wise CSS architecture and dark/light themes via CSS variables.",
+            "Built component-based React UI with conditional rendering, state-driven modals and condition-based classes; ongoing fixes on the live app."
+          ]
+        },
+        {
+          "name": "TNG – CMS & Dashboard",
+          "stack": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "points": [
+            "Redesigned the CMS application and dashboard from Figma to HTML/CSS while keeping the existing CSS structure and theme consistent."
+          ]
+        },
+        {
+          "name": "MXPRM Office Management",
+          "stack": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "points": [
+            "Fixed UI bugs across attendance, salary, leave and timesheet modules.",
+            "Resolved theme issues across 5 colour themes and Normal/Compact modes; added mobile-responsive UI."
+          ]
+        },
+        {
+          "name": "Reeborn (RMS) Store Management",
+          "stack": [
+            "React.js",
+            "Ant Design",
+            "Tailwind CSS"
+          ],
+          "points": [
+            "Designed and developed 5–6 tablet-responsive screens and improved components across the app.",
+            "Built 4–5 HTML/CSS PDFs (Invoice, Advance Payment, Payment Collection) with HTML tables and Ant Design."
+          ]
+        },
+        {
+          "name": "Survey Desktop Application",
+          "stack": [
+            "React.js",
+            "CSS"
+          ],
+          "points": [
+            "Custom survey progress bar, updated chart interfaces and 10–12 page PDF reports (new and modified)."
+          ]
+        },
+        {
+          "name": "Websites, Landing Pages & WAP",
+          "stack": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "points": [
+            "8-page corporate website with a JavaScript mobile menu, and the 4-section Fanatic landing page with a contact modal.",
+            "Guidpick WAP: 9–10 screens redesigned from Figma with fixed-width mobile/desktop layouts."
+          ]
+        },
+        {
+          "name": "Emailers, HTML5 Banners & Social",
+          "stack": [
+            "HTML emailers",
+            "Google Web Designer",
+            "Canva"
+          ],
+          "points": [
+            "Table-based HTML/CSS emailers (Tyre Trend / Motor Trend).",
+            "HTML5 ads, banners, GIF and interactive animations; 10–12 festival social media creatives."
+          ]
+        }
+      ]
+    },
+    {
+      "role": "UI Developer / Web Designer",
+      "company": "Infomanav",
+      "period": "1 Aug 2024 – 24 May 2025",
+      "location": "Nashik, Maharashtra",
+      "current": false,
+      "summary": "React.js UI for fintech and capital-market products: landing pages, dashboards and trading web apps.",
+      "projects": [
+        {
+          "name": "Stolity Pre-Login Webpage",
+          "stack": [
+            "React.js",
+            "React Router",
+            "AOS"
+          ],
+          "points": [
+            "Responsive React pre-login page with React Router navigation, AOS animations and dynamic map()-rendered cards."
+          ]
+        },
+        {
+          "name": "Propstack",
+          "stack": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "points": [
+            "Responsive capital market landing page, after-login UI and modal interfaces."
+          ]
+        },
+        {
+          "name": "Nova Webapp",
+          "stack": [
+            "React.js",
+            "Charts"
+          ],
+          "points": [
+            "Dashboard UI with 15 interactive charts, reusable components and dashboard animations."
+          ]
+        },
+        {
+          "name": "Five Paisa Webapp",
+          "stack": [
+            "React.js",
+            "localStorage"
+          ],
+          "points": [
+            "Drag-and-drop and show/hide table columns with localStorage persistence and dynamic stock-performance styling."
+          ]
+        }
+      ]
+    }
+  ]
+}
